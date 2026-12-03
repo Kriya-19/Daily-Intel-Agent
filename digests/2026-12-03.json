@@ -1,0 +1,172 @@
+{
+  "ai_news": [
+    {
+      "headline": "AWS brings Anthropic's Claude to customer data centers",
+      "summary": "AWS is making Anthropic Claude available on-premises for the first time by integrating it into its fully managed AI Factories infrastructure. This move allows enterprise customers to deploy advanced AI models directly within their own data center environments.",
+      "why_it_matters": "Enterprise cloud providers are finding ways to balance heavy AI compute demands with strict data residency and security compliance requirements.",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+    },
+    {
+      "headline": "Google launches Gemini 4 Live with real-time speed",
+      "summary": "Google has announced Gemini 4 Live, a voice model boasting a 3x speed boost and the ability to speak before the user finishes. Developers also gain access to a proactive video option for real-time camera and screen analysis.",
+      "why_it_matters": "Real-time, ultra-low latency voice models are shifting the UX paradigm from conversational text chat to fluid, human-like voice agents.",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+    },
+    {
+      "headline": "Nvidia CEO admits to chip diversion during hearing",
+      "summary": "During a 12-hour closed-door congressional testimony, Nvidia CEO Jensen Huang admitted to chip diversion to China and noted political pressure from JD Vance regarding his board position.",
+      "why_it_matters": "Heightens regulatory scrutiny on supply chain integrity and semiconductor export controls amid intensifying US-China tech tensions.",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
+    },
+    {
+      "headline": "OpenAI targets SB Energy data center for Jalapeno chips",
+      "summary": "OpenAI is reportedly in talks with SB Energy to install approximately 300 megawatts of its custom-designed 'Jalapeno' chips in a leased SoftBank-backed data center.",
+      "why_it_matters": "Highlights the massive infrastructure race and vertical integration strategies by frontier AI labs moving into custom silicon and dedicated energy sourcing.",
+      "source": "ET Tech",
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-eyes-sb-energy-data-center-for-jalapeno-chips/articleshow/136356210.cms"
+    },
+    {
+      "headline": "Amazon unveils open-weight model Ergo and new chip",
+      "summary": "Amazon introduced its new open-weight AI model named Ergo along with a faster proprietary chip at its annual conference, entering the open-weight space largely dominated by overseas alternatives.",
+      "why_it_matters": "Expands enterprise choices in open-weight models, challenging proprietary silos and providing more customizable deployment options.",
+      "source": "ET Tech",
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/amazon-unveils-new-open-weight-ai-model-faster-chip-at-annual-conference/articleshow/136360257.cms"
+    }
+  ],
+  "tech_news": [
+    {
+      "headline": "Apple acknowledges hinge issues and screen shortage for iPhone Duo",
+      "summary": "Early buyers of the $1,999 iPhone Duo foldable phone have reported inner screen cracks due to hinge problems. Apple is offering replacements, but retail stores are facing a severe shortage of parts.",
+      "why_it_matters": "Hardware durability and repair logistics remain a key bottleneck for consumer adoption of high-end foldable devices.",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs"
+    },
+    {
+      "headline": "Waymo expands robotaxi services to teens in six cities",
+      "summary": "Alphabet's Waymo is opening its autonomous vehicle hailing services to teenagers in six additional cities, bringing the total to eight cities where minors can ride unaccompanied.",
+      "why_it_matters": "Autonomous fleets are gradually expanding demographic access, signaling growing confidence in operational safety profiles.",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/"
+    },
+    {
+      "headline": "Google Meet introduces prominent recording and capturing badge",
+      "summary": "Google Meet is rolling out a consolidated 'Capturing' badge in the top-right corner of web calls to clearly signal when recording or transcription tools are active.",
+      "why_it_matters": "Enhances compliance and privacy transparency for enterprise users as automated meeting transcription becomes ubiquitous.",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed"
+    },
+    {
+      "headline": "OpenSSH and WireGuard push for Post-Quantum Cryptography",
+      "summary": "Network security protocols are adapting to future threats with OpenSSH detailing its Post-Quantum Cryptography standards and WireGuard discussing version 2 and post-quantum wires.",
+      "why_it_matters": "Critical infrastructure and security professionals must prepare for 'harvest now, decrypt later' quantum computing threats.",
+      "source": "Hacker News",
+      "link": "https://www.openssh.org/pq.html"
+    },
+    {
+      "headline": "Public safety tech firm Flock lays off 28% of staff",
+      "summary": "Public safety company Flock is cutting 28% of its workforce, following an earlier staff reduction in October, pointing to ongoing correction within growth-stage tech sectors.",
+      "why_it_matters": "Even sectors benefiting from security and monitoring tailwinds are facing cost rationalization pressures.",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/"
+    }
+  ],
+  "finance_news": [
+    {
+      "headline": "VinFast posts over $1 billion Q3 loss despite rising EV sales",
+      "summary": "Nasdaq-listed Vietnamese electric vehicle maker VinFast reported a net loss exceeding $1 billion in the third quarter, continuing a multi-quarter streak of massive losses despite increasing sales volume.",
+      "why_it_matters": "Underscores the immense capital burn and margin pressures plaguing pure-play EV manufacturers in a competitive global market.",
+      "source": "ET Markets",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/vietnam-ev-maker-reports-over-1-bn-q3-loss-rising-sales/articleshow/136382910.cms"
+    },
+    {
+      "headline": "FIU penalizes crypto exchange Kraken over AML violations",
+      "summary": "India's Financial Intelligence Unit has levied a penalty of over Rs 8.64 crore on Kraken for serious breaches of anti-money laundering laws and failure to meet reporting standards for Indian clients.",
+      "why_it_matters": "Global crypto platforms face increasingly stringent local regulatory enforcement and cross-border compliance costs.",
+      "source": "ET Markets",
+      "link": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/fiu-imposes-over-rs-8-crore-penalty-on-us-crypto-exchange-kraken/articleshow/136382848.cms"
+    },
+    {
+      "headline": "Court halts Kalshi from offering underage sports betting in NY",
+      "summary": "A court order has forced prediction market Kalshi to stop offering sports gambling options to individuals aged 18 to 20 in New York, following reports of heavy losses among young users.",
+      "why_it_matters": "Regulatory scrutiny on prediction markets and gamified trading platforms offering sports-related contracts is intensifying.",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/"
+    },
+    {
+      "headline": "SEBI clarifies dual directorship rules for AMC boards",
+      "summary": "The Securities and Exchange Board of India has clarified that independent directors on asset management company boards can also serve on boards of sponsor group companies, subject to compliance.",
+      "why_it_matters": "Streamlines governance frameworks for mutual fund sponsors and asset managers in emerging financial markets.",
+      "source": "ET Markets",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-clarifies-norms-for-dual-directorships-on-amc-and-sponsor-group-company-boards/articleshow/136377744.cms"
+    },
+    {
+      "headline": "Amazon agrees to $20 million settlement over California hazardous waste",
+      "summary": "Amazon has agreed to pay $20 million in fines and cease improper hazardous waste dumping practices in California following a multi-year state investigation.",
+      "why_it_matters": "Highlights escalating corporate liability and environmental compliance enforcement for large-scale logistics operations.",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/"
+    }
+  ],
+  "startup_funding": [
+    {
+      "company": "Discovery Loop",
+      "amount": "$1,200M",
+      "investor": "Jeff Dean (Founder)",
+      "one_liner": "AI startup building its entire infrastructure from scratch using autonomous agents.",
+      "link": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+    },
+    {
+      "company": "Eon",
+      "amount": "$250M",
+      "investor": "Undisclosed",
+      "one_liner": "AI data startup scaling to a $7 billion valuation.",
+      "link": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/"
+    },
+    {
+      "company": "Ora",
+      "amount": "$75M",
+      "investor": "Sequoia, Index, and Bessemer",
+      "one_liner": "Preparing the web's infrastructure for AI agents in collaboration with major labs.",
+      "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"
+    },
+    {
+      "company": "Pure",
+      "amount": "$12.5M",
+      "investor": "Undisclosed",
+      "one_liner": "Building a modern, stock-like online marketplace for precious metals.",
+      "link": "https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/"
+    },
+    {
+      "company": "FoodMarble",
+      "amount": "$8.9M",
+      "investor": "Undisclosed",
+      "one_liner": "Using breath tests and AI to decode the gut microbiome.",
+      "link": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-decode-the-gut-microbiome/"
+    }
+  ],
+  "stocks_to_watch": [
+    {
+      "ticker": "AMZN",
+      "reason": "Amazon is actively expanding its AI footprint with new open-weight models, material science partnerships, and cloud infrastructure updates, while managing regulatory settlements."
+    },
+    {
+      "ticker": "GOOGL",
+      "reason": "Google's rollout of Gemini 4 Live and real-time voice processing positions it aggressively in the consumer and developer AI ecosystem."
+    },
+    {
+      "ticker": "AAPL",
+      "reason": "Apple is managing retail parts shortages and hardware durability questions following the launch of the iPhone Duo foldable."
+    }
+  ],
+  "hiring_trends": {
+    "signal": "While foundational AI infrastructure and agent startups are securing massive seed rounds and expanding aggressively, certain segments of tech and public safety are experiencing deep workforce contractions.",
+    "source": "Based on TechCrunch funding reports and Flock layoffs."
+  },
+  "contrarian_insight": {
+    "take": "The rush to deploy autonomous coding agents and fully automated software factories will ultimately increase, rather than decrease, the strategic value of human developer oversight.",
+    "reasoning": "As industry leaders like Sonar's CEO point out, context drift and integration failures mean that raw generation speed creates more technical debt, placing a premium on human architects who can supply precise context and validation."
+  }
+}
