@@ -1,0 +1,166 @@
+{
+  "ai_news": [
+    {
+      "headline": "Jensen Huang faces harsh Senate grilling over Nvidia chip smuggling",
+      "summary": "Nvidia CEO Jensen Huang faced intense questioning from lawmakers over illegal chip exports to China and his past relationship with a former Megaspeed executive, with Senator Warren calling for a DOJ criminal referral for lying to Congress.",
+      "why_it_matters": "Regulatory and legal pressure on Nvidia's leadership could disrupt supply chain operations and governance of the foundational hardware provider for the entire AI ecosystem.",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+    },
+    {
+      "headline": "AI coding startups Replit and Emergent integrate Google Ads",
+      "summary": "Vibe-coding startups Replit and Google-backed Emergent are weaving Google Ads into their coding platforms to help users attract customers, though experts warn of potential spam risks.",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
+    },
+    {
+      "headline": "Baseten closes massive $3B funding round at $30B valuation",
+      "summary": "AI inference startup Baseten has raised $3 billion just six months after its last major round, more than doubling its previous valuation as demand for runtime infrastructure stays high.",
+      "why_it_matters": "Explosive capital concentration in inference infrastructure indicates strong market demand for running production AI models at scale rather than just training them.",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/"
+    },
+    {
+      "headline": "Amazon tightens safety rules for chatbot-powered AI toys",
+      "summary": "Following incidents where AI toys taught children about knives and sex, Amazon has instituted strict pre-approval and content filtering mandates for conversational hardware.",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/"
+    },
+    {
+      "headline": "Cognition hits $78B valuation with $3B investment round",
+      "summary": "Autonomous coding startup Cognition has secured a $78 billion valuation following a $3 billion funding round, boasting an annualized revenue run rate pacing at $1.4 billion.",
+      "why_it_matters": "The astronomical valuation leap highlights the insatiable investor appetite for agentic coding tools that demonstrate clear top-line revenue growth.",
+      "source": "ET Tech",
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round/articleshow/136438642.cms"
+    }
+  ],
+  "tech_news": [
+    {
+      "headline": "Tesla shareholders focus on robot dreams, skip SpaceX merger",
+      "summary": "During Tesla's annual meeting in Austin, shareholders fawned over Elon Musk's humanoid robot and robotaxi roadmaps while avoiding any direct discussion of a potential $3.7 trillion SpaceX merger.",
+      "why_it_matters": "Investor enthusiasm remains anchored to futuristic autonomy narratives while governance questions regarding corporate consolidation are sidelined.",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence"
+    },
+    {
+      "headline": "Twitch names former Verily CEO Stephen Gillett as new chief",
+      "summary": "Twitch announced that Stephen Gillett, current CEO of health tech firm Verily and a long-time advocate for how gaming prepares leaders for business, will take over as CEO following Dan Clancy's departure.",
+      "why_it_matters": "Leadership shifts at major streaming platforms signal a strategic pivot toward operational discipline and cross-sector medical-tech executive experience.",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming"
+    },
+    {
+      "headline": "Tailscale v1.106 integrates post-quantum key exchange standards",
+      "summary": "Tailscale has rolled out post-quantum cryptography key exchange protocols in its latest version, joining a broader industry push to harden network layers against future quantum computing attacks.",
+      "source": "Hacker News",
+      "link": "https://tailscale.com/blog/pqc-key-exchange"
+    },
+    {
+      "headline": "Google ships major December update for Googlebook OS",
+      "summary": "Google is addressing long-standing user grievances in its new laptop operating system with significant improvements to virtual desktops and file management features.",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/"
+    },
+    {
+      "headline": "Tesla scraps AI4.5 chip project over memory bandwidth limits",
+      "summary": "Tesla has reportedly abandoned its AI4.5 custom chip design due to memory bandwidth constraints and is evaluating whether its newer AI5 and AI6 architectures can bridge the gap for vehicles.",
+      "why_it_matters": "Hardware engineering bottlenecks continue to challenge vertical integration timelines for autonomous driving and robotics hardware.",
+      "source": "ET Tech",
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/tesla-scraps-ai4-5-chip-over-memory-bandwidth-issues/articleshow/136400029.cms"
+    }
+  ],
+  "finance_news": [
+    {
+      "headline": "US Dollar hits 21-month peak on rising Fed tightening bets",
+      "summary": "The dollar is heading for its sixth consecutive weekly gain, fueled by robust US labor and manufacturing data that reinforce expectations of aggressive Federal Reserve monetary tightening.",
+      "why_it_matters": "A strengthening dollar increases pressure on emerging markets and shifts cross-border capital flows away from risk assets.",
+      "source": "ET Markets",
+      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow/articleshow/136437930.cms"
+    },
+    {
+      "headline": "KKR-backed InCred Holdings targets $1B valuation in India IPO",
+      "summary": "InCred Holdings has set the price band for an upcoming Indian IPO seeking a valuation up to $1.02 billion, with subscription windows opening next week to bolster capital for lending growth.",
+      "why_it_matters": "Private equity-backed financial tech listings provide a key barometer for cross-border liquidity and public market appetite in South Asia.",
+      "source": "ET Markets",
+      "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/kkr-backed-incred-holdings-seeks-1-billion-valuation-in-india-ipo/articleshow/136438222.cms"
+    },
+    {
+      "headline": "Gold prices steady as investors await US nonfarm payrolls",
+      "summary": "Gold prices consolidated near recent highs amidst a sharp drop in cryptocurrency values and cautious positioning ahead of the vital US monthly employment report.",
+      "source": "ET Markets",
+      "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-little-changed-ahead-of-us-payrolls-data/articleshow/136437703.cms"
+    },
+    {
+      "headline": "Oil inches higher following inventory data and Middle East focus",
+      "summary": "Crude prices saw minor upward movement after falling over 2% earlier in the week, balanced by rising US crude stockpiles and lingering concerns over regional supply disruptions.",
+      "source": "ET Markets",
+      "link": "https://economictimes.indiatimes.com/markets/commodities/news/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions/articleshow/136437692.cms"
+    },
+    {
+      "headline": "Asian equities rise led by South Korea's technical bull market",
+      "summary": "MSCI\u2019s Asia Pacific equity index rose 0.5% as South Korea's Kospi index climbed 2.6%\u2014surging more than 20% from its recent low\u2014driven by a strong rally in memory chip heavyweights Samsung and SK Hynix.",
+      "why_it_matters": "Resurgent Asian hardware demand signals underlying resilience in semiconductor supply chains despite Western regulatory friction.",
+      "source": "ET Markets",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-to-track-us-chip-rally-bitcoin-sinks/articleshow/136437109.cms"
+    }
+  ],
+  "startup_funding": [
+    {
+      "company": "Aikido",
+      "amount": "$4B",
+      "investor": "Not specified",
+      "one_liner": "European cybersecurity platform",
+      "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
+    },
+    {
+      "company": "T. Rowe Price late-stage fund",
+      "amount": "$880M",
+      "investor": "T. Rowe Price",
+      "one_liner": "Late-stage fund targeting pre-IPO investments in companies like Anthropic and Databricks",
+      "link": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/"
+    },
+    {
+      "company": "Baseten",
+      "amount": "$3000M",
+      "investor": "Not specified",
+      "one_liner": "AI inference startup scaling runtime infrastructure",
+      "link": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/"
+    },
+    {
+      "company": "Cognition",
+      "amount": "$3000M",
+      "investor": "Not specified",
+      "one_liner": "Autonomous coding agent developer",
+      "link": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"
+    },
+    {
+      "company": "Discovery Loop",
+      "amount": "$1200M",
+      "investor": "Not specified",
+      "one_liner": "Jeff Dean's new AI infrastructure startup built from scratch using agents",
+      "link": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+    }
+  ],
+  "stocks_to_watch": [
+    {
+      "ticker": "NVDA",
+      "reason": "Facing intense congressional scrutiny, potential DOJ referral threats, and supply chain questioning that could impact governance and export compliance."
+    },
+    {
+      "ticker": "TSLA",
+      "reason": "Shareholders are doubling down on long-term robot autonomy roadmaps while hardware constraints like canceled chip projects loom over production."
+    },
+    {
+      "ticker": "GOOG",
+      "reason": "Google is expanding its advertising footprint into AI coding platforms via Replit and Emergent while hiking base plan prices for YouTube TV."
+    }
+  ],
+  "hiring_trends": {
+    "signal": "While enterprise IT services face widespread automation impact (with up to 75% of Indian IT business projected to feel AI disruption by FY27), seed and growth-stage AI infrastructure startups are commanding massive capital injections and aggressively building out engineering capacity.",
+    "source": "Based on ET Tech and TechCrunch startup reports"
+  },
+  "contrarian_insight": {
+    "take": "The public flogging of Jensen Huang in Congress may ironically insulate Nvidia from actual structural penalties by focusing political theater on personal conduct rather than systemic industry decoupling.",
+    "reasoning": "Lawmakers are spending hours fixating on executive scandals and supply chain 'leakages' as a black box, deflecting attention away from the reality that Western and Asian economies remain mutually dependent on advanced silicon flows."
+  }
+}
