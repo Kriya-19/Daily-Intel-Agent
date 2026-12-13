@@ -1,0 +1,168 @@
+{
+  "ai_news": [
+    {
+      "headline": "OpenAI Faces Revenue Slowdown and Sets Up China Subsidiary",
+      "summary": "OpenAI reportedly missed most of its revenue targets in November while simultaneously establishing its first mainland China subsidiary and partnering with local manufacturers. The move comes amid a broader push by safety insiders urging lawmakers to rein in frontier AI development due to internal competitive pressures.",
+      "why_it_matters": "Signals potential growth friction and shifting geographic strategies for the industry leader amid rising regulatory and competitive scrutiny.",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+    },
+    {
+      "headline": "Nvidia Shifts to Hardware Rentals to Combat Chip Smuggling",
+      "summary": "Nvidia CEO Jensen Huang announced that the company will retain ownership of computer systems supplied to regional cloud providers by transitioning from chip sales to rentals. This strategic shift is designed to tighten export-control compliance and curb unauthorized chip flows into China.",
+      "why_it_matters": "A fundamental business model evolution that introduces asset-holding risk for Nvidia in exchange for regulatory protection.",
+      "source": "ET Tech",
+      "link": "https://economictimes.indiatimes.com/tech/technology/nvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware/articleshow/136672084.cms"
+    },
+    {
+      "headline": "AI Fintech Rogo Lands $400M Series E at $3.75B Valuation",
+      "summary": "Rogo, a provider of AI-powered financial analysis tools for investment banks, has secured a massive $400 million Series E round co-led by Bessemer Venture Partners and General Catalyst. The round pushes the company's valuation to $3.75 billion just eight months after its previous mega-raise.",
+      "why_it_matters": "Demonstrates aggressive institutional capital deployment into verticalized enterprise AI applications despite broader revenue deceleration fears.",
+      "source": "TechCrunch Startups",
+      "link": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"
+    },
+    {
+      "headline": "Runlayer Nabs $90M from Tech Heavyweights in Rapid Round",
+      "summary": "Runlayer secured $90 million in a preemptive funding round that came together in under a week, backed by prominent figures including Satya Nadella and Mustafa Suleyman. This marks the startup's third funding round in a single year, bringing its total raised to $132 million.",
+      "why_it_matters": "Highlights intense FOMO-driven capital allocation from elite tech leaders into emerging AI infrastructure and tooling players.",
+      "source": "TechCrunch Startups",
+      "link": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
+    },
+    {
+      "headline": "Ex-OpenAI and Anthropic Insiders Push for Frontier AI Regulation",
+      "summary": "Former safety employees from leading AI labs are actively lobbying lawmakers to enact legislation slowing down frontier AI development. They argue that relentless commercial competition within labs has continually compromised safety assurance protocols.",
+      "why_it_matters": "Internal dissent is increasingly translating into legislative pressure, threatening to alter the regulatory landscape for commercial AI deployment.",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+    }
+  ],
+  "tech_news": [
+    {
+      "headline": "Discord Ditches Electron in Favor of Rust-Based Client",
+      "summary": "Discord is transitioning away from its Electron framework to a new Rust-based client dubbed Discord Phoenix. The architectural overhaul is engineered to deliver substantially faster load times and a significantly reduced memory footprint.",
+      "why_it_matters": "A major win for systems-level performance optimization in consumer desktop software, moving away from resource-heavy web wrappers.",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/"
+    },
+    {
+      "headline": "Anthropic to Join Nasdaq 100 on December 21",
+      "summary": "Following a volatile post-IPO market trajectory, Anthropic is slated to join the Nasdaq 100 index alongside General Hilton Worldwide, Kimberly-Clark, and Medline. The inclusion marks a milestone in the company's transition into mainstream public market benchmarks.",
+      "why_it_matters": "Mandatory index fund purchasing will likely provide structural price support for Anthropic shares despite prior market volatility.",
+      "source": "ET Tech",
+      "link": "https://economictimes.indiatimes.com/tech/technology/anthropic-to-join-tech-heavyweights-in-nasdaq-100-on-december-21/articleshow/136672188.cms"
+    },
+    {
+      "headline": "RadNet Cyber Incidents Expose Patient Data and Disrupt Services",
+      "summary": "Medical imaging giant RadNet disclosed that three recent cyber incidents may have exposed sensitive patient data. The breaches also briefly disrupted operations at its digital health division, DeepHealth, and select imaging facilities.",
+      "why_it_matters": "Reinforces the growing threat vector facing healthcare tech infrastructure and the acute vulnerabilities of consolidated medical data repositories.",
+      "source": "ET Tech",
+      "link": "https://economictimes.indiatimes.com/tech/technology/radnet-says-cyber-incidents-may-have-exposed-patient-data-disrupted-some-services/articleshow/136676698.cms"
+    },
+    {
+      "headline": "Engineered Fabric Cools Skin by Up to 12\u00b0C in Extreme Heat",
+      "summary": "Researchers at KAUST have developed an advanced engineered fabric capable of cooling human skin by up to 12 degrees Celsius under extreme heat conditions. The innovation relies on novel thermal management properties designed for high-stress environments.",
+      "why_it_matters": "Offers significant commercial potential for wearable climate-control apparel amid accelerating global temperature anomalies.",
+      "source": "Hacker News",
+      "link": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat"
+    },
+    {
+      "headline": "SpaceX-Inspired Heat Pump Startup Raises $320M for Data Centers",
+      "summary": "Karman has secured $320 million for its new heat pump unit (HPU) designed specifically for data center cooling. The startup claims its system can move 10 megawatts of heat, replacing five conventional chillers while consuming 10% less power.",
+      "why_it_matters": "Directly targets the critical power and thermal bottlenecks constraining massive data center expansion.",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat pump-startup-raises-320m-to-cool-data-centers/"
+    }
+  ],
+  "finance_news": [
+    {
+      "headline": "Motilal Oswal Study Highlights Top 5-Year Wealth Creators",
+      "summary": "Motilal Oswal Financial Services' annual wealth creation study revealed the top-performing Indian stocks between 2021 and 2026, with Bharat Electronics and Adani Power leading overall and midcap categories. GE Vernova T&D notched the highest total return CAGR at 99%.",
+      "why_it_matters": "Highlights sector rotation patterns and extreme outperformance in heavy industrial and power infrastructure plays over a five-year horizon.",
+      "source": "ET Markets",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/adani-power-hal-vedanta-among-10-best-all-round-wealth-creators-in-5-years-up-to-99-cagr/slideshow/136698308.cms"
+    },
+    {
+      "headline": "India 10-Year G-Sec Yield Projected to Ease Through 2027",
+      "summary": "SBI Research forecasts that India's benchmark 10-year government bond yield will ease to 7.1% by December and slide further to 6.75-7% by March 2027. The current yield hovers around 7.23%, though potential Federal Reserve tightening poses external inflationary risks.",
+      "why_it_matters": "Favorable domestic debt market easing could stimulate corporate borrowing and capital expenditures in emerging sectors.",
+      "source": "ET Markets",
+      "link": "https://economictimes.indiatimes.com/markets/bonds/indias-10-year-g-sec-yield-may-ease-to-7-1-by-december-end-6-75-7-by-march-2027-sbi/articleshow/136695013.cms"
+    },
+    {
+      "headline": "MSEDCL Proposed IPO Set to Pioneer State Utility Listings",
+      "summary": "MSEDCL has filed draft papers for a Rs 10,000-crore IPO, marking India's first public market listing for a state-owned electricity distribution company. The utility plans to use up to Rs 9,500 crore of the proceeds to prepay outstanding debt.",
+      "why_it_matters": "Could unlock a new wave of public offerings and capital market integration for state-run power utilities across India.",
+      "source": "ET Markets",
+      "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/msedcl-ipo-may-usher-in-new-phase-for-state-owned-power-utilities-in-capital-markets-experts/articleshow/136695207.cms"
+    },
+    {
+      "headline": "Nifty Bullish Momentum Tests Key Resistance Near 26,100",
+      "summary": "The Nifty extended its recovery for a third consecutive week with a 0.87% gain, though it faces stiff overhead resistance between 26,000 and 26,100. Analysts note that a decisive move above 26,150 could target 26,300, while a slip below 25,550 would invalidate the bullish trend.",
+      "why_it_matters": "Key technical threshold determining near-term institutional risk appetite and market direction in Indian equities.",
+      "source": "ET Markets",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-outlook-can-nifty-bulls-reclaim-26300-this-week/articleshow/136697015.cms"
+    },
+    {
+      "headline": "Healthcare CEOs Net $4.3B Amid Strains on American Patients",
+      "summary": "A comprehensive Stat report analyzing realized gains of over 350 healthcare CEOs reveals they took home $4.3 billion last year, with average compensation rising 19% to $17 million. This executive windfall comes as high medical bills continue to strain consumers.",
+      "why_it_matters": "Heightens political and regulatory risk regarding executive compensation structures within the broader healthcare and biotech ecosystem.",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/"
+    }
+  ],
+  "startup_funding": [
+    {
+      "company": "Rogo",
+      "amount": "$400M",
+      "investor": "Bessemer Venture Partners and General Catalyst",
+      "one_liner": "AI-powered financial analysis tools for investment banks and money managers.",
+      "link": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"
+    },
+    {
+      "company": "Karman",
+      "amount": "$320M",
+      "investor": "Not specified",
+      "one_liner": "SpaceX-inspired heat pump startup building advanced cooling systems for data centers.",
+      "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat pump-startup-raises-320m-to-cool-data-centers/"
+    },
+    {
+      "company": "Runlayer",
+      "amount": "$90M",
+      "investor": "Iconiq, Satya Nadella, and Mustafa Suleyman",
+      "one_liner": "AI infrastructure and tooling startup securing rapid consecutive funding rounds.",
+      "link": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
+    },
+    {
+      "company": "Prime Minute",
+      "amount": "$24.5M",
+      "investor": "Military veteran founders / Special forces network",
+      "one_liner": "Deploys military tactics and self-steering canisters to suppress wildfires early.",
+      "link": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/"
+    },
+    {
+      "company": "Sunflower",
+      "amount": "$4.2M",
+      "investor": "Not specified",
+      "one_liner": "AI email application designed to reduce clutter and personalize inbox responses.",
+      "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/"
+    }
+  ],
+  "stocks_to_watch": [
+    {
+      "ticker": "NVDA",
+      "reason": "Transitioning from direct hardware sales to rental models to enforce export controls introduces new balance-sheet dynamics and inventory aging risks."
+    },
+    {
+      "ticker": "ADANIPOWER",
+      "reason": "Highlighted as a top multi-year wealth creator and midcap performer in Motilal Oswal's latest annual study."
+    }
+  ],
+  "hiring_trends": {
+    "signal": "Venture capital and elite tech leaders are fiercely backing nimble AI infrastructure and specialized enterprise agent startups via rapid, preemptive funding rounds, while traditional tech companies like Discord pivot engineering talent toward deep systems languages like Rust.",
+    "source": "TechCrunch Startups & Ars Technica"
+  },
+  "contrarian_insight": {
+    "take": "The rush to nationalize AI and enforce rigid government security clearances may backfire by driving top-tier talent underground or overseas.",
+    "reasoning": "Silicon Valley's most creative and effective researchers often possess unconventional backgrounds, lifestyles, or foreign ties. Imposing bureaucratic clearance standards risks freezing out the exact cognitive diversity needed to maintain technological leadership."
+  }
+}
