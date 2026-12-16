@@ -1,0 +1,172 @@
+{
+  "ai_news": [
+    {
+      "headline": "Allstate Confirms Outage Caused by AI Cyberattacks",
+      "summary": "Insurance giant Allstate has admitted that a massive tech outage was triggered by AI-driven cyberattacks, though it maintains no material financial impact is expected. The incident highlights the growing sophistication of automated threat vectors hitting enterprise infrastructure.",
+      "why_it_matters": "Signals a worrying shift as enterprises face automated, AI-scale cyberattacks that can paralyze core operations.",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+    },
+    {
+      "headline": "OpenAI Safety Auditor Goodfire Raises $200M at $2.1B Valuation",
+      "summary": "Goodfire, an AI safety startup hired by OpenAI to help control and understand advanced models, has secured a massive $200 million funding round, pushing its valuation past the $2 billion mark.",
+      "why_it_matters": "Demonstrates that model interpretability and internal safety auditing are becoming immensely lucrative enterprise categories.",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
+    },
+    {
+      "headline": "Nvidia Pauses AI Chip Shipments to China",
+      "summary": "Despite compliance with current U.S. export-control laws, Nvidia has reportedly decided to pause shipments of several artificial intelligence chips to the Chinese market.",
+      "why_it_matters": "Reflects the delicate geopolitical tightrope chipmakers must walk amid shifting regulatory and national security pressures.",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+    },
+    {
+      "headline": "Four U.S. States Sue Major AI Firms Over 'Ultrazardous' Tech",
+      "summary": "A coalition of four state attorneys general has filed a lawsuit against industry heavyweights including OpenAI, Anthropic, Google, Meta, and SpaceX, seeking to halt the development of increasingly powerful AI models over public safety concerns.",
+      "why_it_matters": "Paves a new legal frontier where state-level regulators attempt to classify high-end AI development as an inherently dangerous activity.",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrazardous-activity"
+    },
+    {
+      "headline": "OpenAI Claims Solution to Another Million-Dollar Math Problem",
+      "summary": "OpenAI announced that its AI system has successfully proven the Beal conjecture, one of the seven Millennium Prize math problems backed by a $1 million award from the American Mathematical Society.",
+      "why_it_matters": "Marks a significant leap in raw symbolic reasoning and mathematical problem-solving capabilities for LLMs.",
+      "source": "ET Tech",
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-says-it-has-solved-another-million-dollar-math-problem/articleshow/136775801.cms"
+    }
+  ],
+  "tech_news": [
+    {
+      "headline": "Meta to Impose Strict Teen Scroll Limits and Nighttime Restrictions",
+      "summary": "Following a multi-state settlement, Meta is rolling out initial restrictions on Instagram and Facebook that limit teen usage to two hours a day alongside school and nighttime blackouts.",
+      "why_it_matters": "Underscores intensifying regulatory oversight on social media addiction and youth mental health protection.",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens"
+    },
+    {
+      "headline": "Vanta Lays Off 16% of Staff Amid Corporate Slowdown",
+      "summary": "Compliance automation platform Vanta has cut 16% of its workforce, with the CEO noting that the company grew sluggish and failed to scale revenue efficiently relative to headcount.",
+      "why_it_matters": "Highlights ongoing market corrections in the B2B SaaS sector where inflated headcounts are meeting growth deceleration.",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/"
+    },
+    {
+      "headline": "Tesla Wins EU Approval to Deploy Assisted-Driving Software",
+      "summary": "The 27-member European Union has voted to authorize Tesla's advanced driving system, clearing a major regulatory hurdle for the company across the continent.",
+      "why_it_matters": "Provides a crucial regulatory win that could help Elon Musk unlock key milestones tied to massive executive compensation packages.",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/15/tesla-get-green-light-to-sell-its-assisted-driving-software-across-the-eu/"
+    },
+    {
+      "headline": "Wikipedia Hardware Costs Triple Driven by AI Data Center Boom",
+      "summary": "The Wikimedia Foundation is grappling with a tripling of its hardware operational expenses, exacerbated by surging component demand from AI data centers and heavy automated scraping traffic.",
+      "why_it_matters": "Demonstrates the hidden infrastructure toll that the generative AI boom is imposing on public knowledge repositories.",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/"
+    },
+    {
+      "headline": "Inspur-Linked Firms Shipped $4B in Servers to ByteDance",
+      "summary": "Shipping records reveal that firms linked to blacklisted Chinese server maker Inspur supplied roughly 40% of ByteDance's $11 billion in server imports to Southeast Asia since 2022.",
+      "why_it_matters": "Exposes persistent supply chain workarounds used by tech giants to secure high-performance hardware despite strict U.S. sanctions.",
+      "source": "ET Tech",
+      "link": "https://economictimes.indiatimes.com/tech/technology/inspur-linked-firms-shipped-4-billion-in-servers-to-bytedance-after-us-blacklist-records-show/articleshow/136781602.cms"
+    }
+  ],
+  "finance_news": [
+    {
+      "headline": "Indian Bond Yields Slip as Global Crude and US Yields Rise",
+      "summary": "Indian government bond yields edged higher following a three-session rally, pressured by rebounding Brent crude prices and rising U.S. Treasury yields.",
+      "why_it_matters": "Demonstrates the continued sensitivity of emerging market debt to U.S. macro conditions and commodity fluctuations.",
+      "source": "ET Markets",
+      "link": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-fall-hit-by-higher-oil-prices-us-yields/articleshow/136791620.cms"
+    },
+    {
+      "headline": "Indian Gold ETFs Buck Global Trend with $1B November Inflows",
+      "summary": "Even as global bullion prices retreated roughly 30% from their all-time highs, Indian gold and silver ETFs pulled in massive retail and institutional investments amid aggressive bargain hunting.",
+      "why_it_matters": "Shows a divergence in retail sentiment where domestic buyers treat deep bullion corrections as accumulation opportunities.",
+      "source": "ET Markets",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/gold-silver-prices-tank-30-from-all-time-peak-in-2026-but-indian-gold-etfs-buck-the-global-trend-heres-why/slideshow/136791230.cms"
+    },
+    {
+      "headline": "24 U.S. States Challenge Federal Overreach on Sports Prediction Markets",
+      "summary": "A broad coalition of state attorneys general has sued the Trump administration, arguing that federal regulators cannot rewrite laws to wrest control of sports betting markets away from states.",
+      "why_it_matters": "Highlights an escalating jurisdictional battle between federal agencies and state authorities over the booming prediction market economy.",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/tech-policy/2026/12/24-states-challenge-trump-admins-unlawful-power-grab-over-sports-gambling/"
+    },
+    {
+      "headline": "Sequoia Raises Massive Dedicated Fund to Value Stripe at $159B",
+      "summary": "With Stripe showing no immediate signs of pursuing an initial public offering, Sequoia Capital has structured a massive secondary-market fund solely dedicated to the fintech giant at a $159 billion valuation.",
+      "why_it_matters": "Illuminates how top-tier venture firms are creating bespoke liquidity and holding vehicles to bypass the delayed public markets.",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/"
+    },
+    {
+      "headline": "Nexus Select Trust Acquires Patna Mall for Rs 975 Crore",
+      "summary": "Retail real estate investment vehicle Nexus Select Trust has finalized an agreement to purchase the City Centre mall in Patna from the Ambuja Neotia Group for Rs 975 crore.",
+      "why_it_matters": "Reflects ongoing consolidation and institutional capital deployment into prime Grade-A commercial real estate assets in Tier-2 Indian cities.",
+      "source": "ET Markets",
+      "link": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/nexus-select-trust-acquires-city-centre-mall-in-patna-from-ambuja-neotia-group-for-rs-975-cr/articleshow/136792165.cms"
+    }
+  ],
+  "startup_funding": [
+    {
+      "company": "Goodfire",
+      "amount": "$200M",
+      "investor": "Not specified",
+      "one_liner": "AI model safety auditor and interpretability platform",
+      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
+    },
+    {
+      "company": "ClickHouse",
+      "amount": "$500M",
+      "investor": "Goldman Sachs",
+      "one_liner": "High-performance database infrastructure built for AI agents",
+      "link": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/"
+    },
+    {
+      "company": "Runlayer",
+      "amount": "$90M",
+      "investor": "Iconiq, Satya Nadella, and Mustafa Suleyman",
+      "one_liner": "Preemptive funding round scaling enterprise AI tooling",
+      "link": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
+    },
+    {
+      "company": "Freebuff",
+      "amount": "$15M",
+      "investor": "Y Combinator",
+      "one_liner": "Ad-supported monetization platform for free AI utility tools",
+      "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"
+    },
+    {
+      "company": "Kara",
+      "amount": "$8.2M",
+      "investor": "Not specified",
+      "one_liner": "Advanced chip cooling solutions utilizing lab-grown diamonds",
+      "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
+    }
+  ],
+  "stocks_to_watch": [
+    {
+      "ticker": "NVDA",
+      "reason": "Navigating export pauses to China while quietly backing major infrastructure financing facilities like Oracle's $15.7B equipment deal."
+    },
+    {
+      "ticker": "TSLA",
+      "reason": "Secured major regulatory approval across the EU for its assisted-driving software, clearing a critical path toward executive compensation targets."
+    },
+    {
+      "ticker": "SPOT",
+      "reason": "Aggressively expanding its audiobook monetization model with new family plans and catalog tiers to challenge Audible."
+    }
+  ],
+  "hiring_trends": {
+    "signal": "While foundational AI infrastructure and safety startups are commanding massive capital injections and hiring aggressively, traditional B2B SaaS firms are trimming bloated headcounts to reverse operational sluggishness.",
+    "source": "Based on Vanta layoffs, ClickHouse/Goodfire funding rounds, and Wikipedia scaling strains."
+  },
+  "contrarian_insight": {
+    "take": "The narrative that surging AI data center costs will crush open web platforms misses how infrastructure constraints will ultimately force a transition to paid micro-licensing models that protect content creators.",
+    "reasoning": "While Wikipedia and publishers complain about soaring hardware and scraping overhead, these pressures are making uncompensated data harvesting economically unsustainable, effectively forcing big tech to finally internalize the true cost of human data."
+  }
+}
