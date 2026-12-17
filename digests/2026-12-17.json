@@ -1,0 +1,176 @@
+{
+  "ai_news": [
+    {
+      "headline": "Google launches Titanium, a dedicated cyber AI model",
+      "summary": "Google has launched Gemini Titanium, a specialized frontier AI model designed for cybersecurity. The model was used internally to uncover zero-day vulnerabilities in critical systems amid rising concerns over automated AI-driven cyber threats.",
+      "why_it_matters": "Marks a major shift toward dual-use cyber defense models built directly into frontier AI portfolios.",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+    },
+    {
+      "headline": "OpenAI and Anthropic accused of bending safety rules",
+      "summary": "Sworn statements from former researchers at OpenAI and Anthropic allege that commercial pressures and employee financial incentives forced the companies to compromise their internal AI safety protocols to stay competitive.",
+      "why_it_matters": "Directly impacts trust in self-regulated AI governance as regulatory scrutiny intensifies.",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+    },
+    {
+      "headline": "State AGs target frontier AI under existing laws",
+      "summary": "Four state attorneys general are bypassing the legislative process, instead invoking long-standing negligence and public nuisance laws to halt potentially dangerous frontier AI development.",
+      "why_it_matters": "Signals a new wave of legal friction and state-level enforcement actions against AI labs.",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-reine-in-frontier-ai/"
+    },
+    {
+      "headline": "Meta expands Muse agent across apps and Ray-Ban glasses",
+      "summary": "Meta's Muse agent can now generate images and videos across Meta apps and is rolling out as a beta feature on Meta AI smart glasses in the US with cross-device continuity.",
+      "why_it_matters": "Accelerates consumer exposure to generative multimodal AI tools, increasing competition in hardware-integrated AI assistants.",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+    },
+    {
+      "headline": "Anthropic halts work with Mercor following cyberattack",
+      "summary": "Anthropic has temporarily suspended its partnership with AI training data provider Mercor after the startup was hit by a cyberattack.",
+      "why_it_matters": "Exposes vulnerabilities in the third-party data supply chain underpinning frontier LLM development.",
+      "source": "ET Tech",
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-halts-work-with-ai-data-startup-mercor-after-cyberattack/articleshow/136807995.cms"
+    }
+  ],
+  "tech_news": [
+    {
+      "headline": "Apple Vision Pro supply dries up across US stores",
+      "summary": "Apple Vision Pro inventory has reportedly dried up at nearly all US Apple retail stores, with employees noting it feels like a dead product as Apple shifts focus toward cheaper hardware and smart glasses.",
+      "why_it_matters": "Signals a strategic retreat for high-end spatial computing hardware in its current form factor.",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply"
+    },
+    {
+      "headline": "Linux kernel privilege escalation vulnerability exposed",
+      "summary": "A security advisory has revealed a widespread Linux privilege escalation flaw affecting every kernel version from v4.20 onward, presenting severe enterprise infrastructure risks.",
+      "why_it_matters": "Demands immediate patching across global cloud infrastructure and server deployments.",
+      "source": "Hacker News",
+      "link": "https://seclists.org/oss-sec/2026/q4/1214"
+    },
+    {
+      "headline": "Canada passes Bill C-22, prompting tech departures",
+      "summary": "Canada's newly passed Bill C-22 grants the government authority to order digital services to build surveillance tools into products without judicial authorization, causing companies like Windscribe to leave the country.",
+      "why_it_matters": "Highlights growing sovereign friction over encryption, privacy mandates, and data localization.",
+      "source": "Hacker News",
+      "link": "https://news.ycombinator.com/item?id=50927980"
+    },
+    {
+      "headline": "Tesla applies for California robotaxi testing permit",
+      "summary": "Tesla has formally kicked off its regulatory push for a commercial robotaxi service in California by applying for a driverless testing permit.",
+      "why_it_matters": "Advances Tesla's autonomous ride-hailing ambitions into heavily regulated municipal markets.",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/"
+    },
+    {
+      "headline": "Google hit with $1 billion FTC settlement over AI in schools",
+      "summary": "Google has agreed to a $1 billion FTC settlement following pressure from parents and regulators, forcing the tech giant to allow school children to opt out of AI search features.",
+      "why_it_matters": "Imposes massive financial and compliance costs on deploying generative AI tools to educational demographics.",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/"
+    }
+  ],
+  "finance_news": [
+    {
+      "headline": "Indian bonds and rupee slide as Brent crude spikes",
+      "summary": "Indian government bonds weakened and the rupee dropped toward 92.41 against the dollar as Brent crude surged toward $88 a barrel amid rising Middle East tensions and persistent inflation worries.",
+      "why_it_matters": "Increases macroeconomic headwinds for emerging market assets facing imported inflation pressures.",
+      "source": "ET Markets",
+      "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-brent-surges-5-5-in-two-sessions-fans-inflation-worries/articleshow/136810686.cms"
+    },
+    {
+      "headline": "Micron shares surge on expanded Apple partnership",
+      "summary": "Micron stock jumped following an expanded $8.5 billion partnership with Apple and plans to scale up Virginia semiconductor manufacturing to meet soaring AI memory demand.",
+      "why_it_matters": "Reinforces strong capital expenditure and supply chain commitments in domestic semiconductor production.",
+      "source": "ET Markets",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/micron-stock-surges-on-expanded-apple-deal-ahead-of-earnings/slideshow/136809862.cms"
+    },
+    {
+      "headline": "Ribbit Capital eyes $1.5 billion across three new funds",
+      "summary": "Prominent fintech venture firm Ribbit Capital is setting up three new investment vehicles with a target of $500 million each, totaling $1.5 billion in fresh dry powder.",
+      "why_it_matters": "Signals sustained institutional confidence and massive liquidity pools ready to deploy into the fintech sector.",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/"
+    },
+    {
+      "headline": "China reports Trump and Xi agreement on semiconductor cooperation",
+      "summary": "Chinese state media reported that US President Donald Trump and Xi Jinping agreed to cooperate on chips, with the US potentially easing restrictions on semiconductor exports.",
+      "why_it_matters": "Could dramatically reshape global supply chain restrictions and trade dynamics for major chipmakers.",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/"
+    },
+    {
+      "headline": "TCS and Adani units lead Indian market wealth eroders",
+      "summary": "Data reveals that TCS and multiple Adani group companies shed massive market value between 2021 and 2026, wiping out billions in shareholder wealth over a five-year period.",
+      "why_it_matters": "Highlights long-term valuation corrections among large-cap Indian enterprises amidst shifting growth multiples.",
+      "source": "ET Markets",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/rs-1-17-lakh-crore-wipeout-tcs-adani-green-among-top-10-biggest-wealth-eroders-in-5-years/slideshow/136809731.cms"
+    }
+  ],
+  "startup_funding": [
+    {
+      "company": "Cyera",
+      "amount": "$1,000M",
+      "investor": "Not specified",
+      "one_liner": "Agent safety and data security platform monitoring AI behavior, now valued at $20B.",
+      "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
+    },
+    {
+      "company": "Physical Intelligence",
+      "amount": "$1,500M",
+      "investor": "Avenir and Lux Capital",
+      "one_liner": "Robotics AI startup building general-purpose physical intelligence models at a $20.6B valuation.",
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/physical-intelligence-launches-new-model-after-raising-1-5-billion-in-new-round/articleshow/136809369.cms"
+    },
+    {
+      "company": "ClickHouse",
+      "amount": "$500M",
+      "investor": "Goldman Sachs",
+      "one_liner": "High-performance database platform optimized for AI agent workloads, valued at $25B.",
+      "link": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/"
+    },
+    {
+      "company": "Goodfire",
+      "amount": "$200M",
+      "investor": "Not specified",
+      "one_liner": "AI safety audit and model interpretability firm working with OpenAI at a $2.1B valuation.",
+      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2.1b-valuation/"
+    },
+    {
+      "company": "Freebuff",
+      "amount": "$15M",
+      "investor": "Y Combinator",
+      "one_liner": "Y Combinator-backed startup building ad-supported free AI tools.",
+      "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"
+    }
+  ],
+  "stocks_to_watch": [
+    {
+      "ticker": "AAPL",
+      "reason": "Facing Vision Pro sales freezes while expanding critical memory supply partnerships with Micron."
+    },
+    {
+      "ticker": "GOOG",
+      "reason": "Absorbing a heavy $1B FTC settlement regarding school AI tools while launching new enterprise cybersecurity models."
+    },
+    {
+      "ticker": "MU",
+      "reason": "Surging on an expanded multi-billion-dollar Apple deal and booming AI-driven memory demand."
+    },
+    {
+      "ticker": "TSLA",
+      "reason": "Kicking off the formal regulatory approval process for autonomous robotaxi operations in California."
+    }
+  ],
+  "hiring_trends": {
+    "signal": "Tech employers are simultaneous executing large-scale layoffs to trim fat (like Vanta's 16% reduction) and instituting internal usage austerity measures (like Meta's token budgets), even as massive capital injections flow into specialized AI security and robotics startups.",
+    "source": "Based on TechCrunch, ET Tech, and startup funding reports."
+  },
+  "contrarian_insight": {
+    "take": "The narrative that state-level AG lawsuits and regulatory settlements will slow down AI innovation is backward; it actually accelerates the commoditization of safety as a paid enterprise software category.",
+    "reasoning": "When compliance becomes mandatory via tort law and FTC fines rather than voluntary pledges, enterprise spending pivots directly into buying third-party safety and governance infrastructure (evidenced by Cyera's massive $1B raise and Goodfire's valuation), turning regulatory pressure into a massive monetization engine for B2B security startups."
+  }
+}
