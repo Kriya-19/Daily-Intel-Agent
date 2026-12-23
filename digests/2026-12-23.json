@@ -1,0 +1,122 @@
+{
+  "ai_news": [
+    {
+      "headline": "OpenAI and Anthropic Face Scrutiny Over 'Black Box' Math Claims",
+      "summary": "Mathematicians are challenging OpenAI and Anthropic for claiming to solve major math problems without publishing verifiable steps or proper discovery announcements. Meanwhile, OpenAI loosened restrictions on models for cybersecurity professionals while Microsoft's CEO slammed labs for capitalizing on cybersecurity crises.",
+      "why_it_matters": "The tension between commercial secrecy and scientific rigor threatens the credibility of frontier AI claims.",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
+    },
+    {
+      "headline": "Meta's AI Assistant Faces Antitrust Backlash in India and Global Push",
+      "summary": "Meta is betting big on social AI agents that communicate with one another, but its 'Muse' assistant on WhatsApp is already facing an antitrust challenge from an Indian nonprofit demanding rival AI access. Additionally, Friend's AI pendant shifted to a premium $999/month model.",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
+    },
+    {
+      "headline": "Cognition Brings Devin Coding Agent to Mobile Devices",
+      "summary": "Cognition has expanded its AI coding agent, Devin, to iPhone and iPad, allowing developers to manage tasks, review pull requests, and merge code on the go. This marks a major step toward ubiquitous mobile AI task delegation.",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+    },
+    {
+      "headline": "Grammarly Settles Author Lawsuit Over AI Expert Review Feature",
+      "summary": "Grammarly parent company Superhuman agreed to pay up to $3.5 million to settle a class-action lawsuit led by journalist Julia Angwin. The suit alleged privacy and publicity rights violations regarding an AI feature that used expert names without permission.",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-settles-lawsuit-from-authors-over-ai-expert-review-feature"
+    },
+    {
+      "headline": "Cloudflare Quietly Alters Responsible AI Data Training Language",
+      "summary": "Archival data reveals that Cloudflare removed language explicitly stating they do not train large language models on customer data from their Responsible AI page, raising eyebrows regarding data privacy practices.",
+      "source": "Hacker News",
+      "link": "https://news.ycombinator.com/item?id=51016411"
+    }
+  ],
+  "tech_news": [
+    {
+      "headline": "SpaceX Recovers Both Starship and Super Heavy Booster Together",
+      "summary": "In its 16th flight test, SpaceX successfully recovered both the Starship spacecraft and its heavy booster simultaneously for the first time on the mudflats of South Texas, marking a major milestone in rocketry.",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
+    },
+    {
+      "headline": "FTC Sues Roblox Over Alleged Child Safety Deceptions",
+      "summary": "The FTC, alongside Pennsylvania and Utah, filed a lawsuit against Roblox and CEO David Baszucki, alleging deceptive trade practices regarding safety features, chat filters, and the protection of minors' personal data.",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit"
+    },
+    {
+      "headline": "Critical 8-Year-Old Linux Kernel Vulnerability Disclosed",
+      "summary": "A privilege escalation flaw dating back to December 2018, dubbed 'Dirty Wrap,' has been uncovered, giving potential attackers root access on affected Linux systems.",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/"
+    },
+    {
+      "headline": "Uber and WeRide Expand Robotaxi Partnership to London",
+      "summary": "Uber is expanding its autonomous vehicle footprint by partnering with WeRide to bring GXR self-driving vehicles to London in the coming weeks.",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/"
+    },
+    {
+      "headline": "California Proposes $2.5M Penalty on Waymo Over Minors",
+      "summary": "A unit of the California Public Utilities Commission proposed a $2.5 million penalty against Alphabet's Waymo for allegedly violating transport regulations concerning minors in autonomous vehicles.",
+      "source": "ET Tech",
+      "link": "https://economictimes.indiatimes.com/tech/technology/california-proposes-2-5-million-penalty-on-waymo-over-transporting-minors/articleshow/136968767.cms"
+    }
+  ],
+  "finance_news": [
+    {
+      "headline": "US Approves New Chip Export Curbs Triggering Tech Sell-Off",
+      "summary": "Fresh US export restrictions targeting China have triggered a sharp sell-off in technology stocks, sending shares of Intel and AMD tumbling up to 8%, despite pushback from industry executives like Nvidia CEO Jensen Huang.",
+      "source": "ET Markets",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/intel-amd-shares-tumble-up-to-8-whats-behind-the-sell-off/slideshow/136973794.cms"
+    },
+    {
+      "headline": "MP Materials Surges 13% Amid US-China Trade and Rare-Earth Tensions",
+      "summary": "Shares of MP Materials jumped 13% driven by tightening rare-earth supply concerns, geopolitical trade tensions with China, and strong production growth reinforced by Pentagon price support.",
+      "source": "ET Markets",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/mp-materials-stock-surges-13-whats-driving-the-rally/slideshow/136971333.cms"
+    },
+    {
+      "headline": "Foreign Institutional Investors Withdraw Heavily from Indian Sectors in CY26",
+      "summary": "FIIs pulled over Rs 10,000 crore each from six key Indian sectors in 2026, with oil and gas, FMCG, automobiles, and power seeing the heaviest structural capital outflows.",
+      "source": "ET Markets",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/fiis-withdraw-over-rs-10000-crore-each-from-6-sectors-in-cy26-power-oil-and-auto-among-them/slideshow/136975039.cms"
+    },
+    {
+      "headline": "Indian Solar Stocks Tumble Up to 82% Amid Government Policy Pause",
+      "summary": "Solar module manufacturers in India experienced severe corrections, plunging up to 82% from peak values due to falling module prices, domestic oversupply, and a government pause on PM Surya Ghar applications.",
+      "source": "ET Markets",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/7-solar-stocks-tumble-up-to-82-from-their-peaks-amid-pm-surya-ghar-pause-time-to-buy/slideshow/136970149.cms"
+    },
+    {
+      "headline": "VC Investing Shifts: Less Diligence and Smaller Stakes",
+      "summary": "Venture capitalists are moving faster, performing less thorough homework, and accepting smaller equity stakes in startups compared to a decade ago, reflecting a structural shift in risk tolerance.",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/"
+    }
+  ],
+  "startup_funding": [],
+  "stocks_to_watch": [
+    {
+      "ticker": "INTC",
+      "reason": "Shares tumbled following fresh US curbs on chip exports to China."
+    },
+    {
+      "ticker": "AMD",
+      "reason": "Caught in the broader tech stock sell-off driven by new semiconductor export restrictions."
+    },
+    {
+      "ticker": "MP",
+      "reason": "Surged 13% as geopolitical rare-earth supply concerns and Pentagon backing elevate strategic positioning."
+    }
+  ],
+  "hiring_trends": {
+    "signal": "While software development is heavily disrupted by agents like Devin moving to mobile, deep tech funding and first-time venture investments in regions like India are experiencing steep pullbacks due to falling VC risk appetite.",
+    "source": "TechCrunch AI and TechCrunch Startups"
+  },
+  "contrarian_insight": {
+    "take": "The aggressive regulatory pushback and antitrust scrutiny targeting AI features (like Meta's Muse) and autonomous systems will ultimately protect incumbent tech giants rather than open the market to competitors.",
+    "reasoning": "Compliance overhead and legal friction disproportionately punish startups and nonprofits attempting to challenge walled gardens, solidifying the market dominance of well-capitalized platforms that can absorb regulatory costs."
+  }
+}
