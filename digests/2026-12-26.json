@@ -1,0 +1,136 @@
+{
+  "ai_news": [
+    {
+      "headline": "Anthropic Operates Primarily on AI Agents",
+      "summary": "Reports indicate that Anthropic is now run by tens of thousands of autonomous agents, with human employees struggling to keep up with the operational pace.",
+      "why_it_matters": "Signals a massive shift toward fully autonomous enterprise execution that traditional tech companies will soon be forced to adopt.",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+    },
+    {
+      "headline": "Sam Altman Calls for New Federal AI Agency",
+      "summary": "OpenAI CEO Sam Altman has publicly advocated for a dedicated federal agency to oversee AI safety, noting models now surpass human capability in vital areas.",
+      "why_it_matters": "Directly impacts compliance overhead and regulatory frameworks for all enterprise AI deployment moving forward.",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+    },
+    {
+      "headline": "Cloudflare Reports 3,000% Jump in AI Hacking Calls",
+      "summary": "Cloudflare saw an extraordinary spike in December cyberattack response requests as malicious actors weaponized AI tools to accelerate exploit campaigns.",
+      "why_it_matters": "Demonstrates that offensive AI capabilities are outpacing corporate perimeter defenses, requiring immediate budget reallocations to AI-driven security.",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+    },
+    {
+      "headline": "Meta Employees Acknowledged AI Traffic Drain on Publishers",
+      "summary": "Unredacted court filings reveal Meta internal discussions admitting their AI models siphon publisher web traffic without sharing the economic benefits.",
+      "why_it_matters": "Exposes mounting legal liabilities and publisher retaliation risks that could disrupt future LLM training data acquisitions.",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+    },
+    {
+      "headline": "Rabbit R1 Gets 'Rebirth' via Agentic OS3 Update",
+      "summary": "Consumer AI device Rabbit R1 has received a major software overhaul featuring its 'agentic operating system' to redeem its initial rocky hardware rollout.",
+      "why_it_matters": "Reflects the industrywide pivot from standalone AI hardware form factors to ambient, multi-platform software agents.",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+    }
+  ],
+  "tech_news": [
+    {
+      "headline": "Dutch Court Bans Sale of Meta's Smart Glasses",
+      "summary": "A court in Amsterdam has banned sales of Meta's internet-connected wearables over structural privacy violations regarding unnoticed public recordings.",
+      "why_it_matters": "Sets a hostile European regulatory precedent for smart eyewear and biometric data collection features.",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
+    },
+    {
+      "headline": "Roblox Agrees to $75M Texas Child Safety Settlement",
+      "summary": "Roblox will pay $75 million to settle a Texas lawsuit, forcing platform changes to protect minors from sexual predators and inappropriate content.",
+      "why_it_matters": "Increases compliance costs and liability risks for virtual world and gaming ecosystems catering to young demographics.",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/"
+    },
+    {
+      "headline": "Tesla Delivers First Cybercab to Private Customer",
+      "summary": "Tesla has completed its first delivery of a steering-wheel-free, pedal-free two-seater Cybercab despite ongoing federal safety investigations.",
+      "why_it_matters": "Marks a milestone for autonomous ride-hailing deployments while testing regulatory patience on unvalidated vehicle designs.",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+    },
+    {
+      "headline": "Volkswagen Faces Existential Crisis Amid Chinese EV Dominance",
+      "summary": "German auto giant Volkswagen is reeling from a $6.5 billion quarterly loss, serving as a warning sign for legacy Western automakers facing Chinese EV competition.",
+      "why_it_matters": "Illustrates the severe disruption legacy industrial giants face as software-first and foreign EV manufacturing outpaces traditional models.",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning"
+    },
+    {
+      "headline": "Italy's Nexi Discloses Payment Data Security Breach",
+      "summary": "Italian payment processor Nexi confirmed that hackers successfully stole sensitive data relating to payment transactions, including card details.",
+      "why_it_matters": "Highlights systemic vulnerabilities in critical European financial infrastructure amidst escalating cyberattack campaigns.",
+      "source": "ET Tech",
+      "link": "https://economictimes.indiatimes.com/tech/technology/hackers-stole-payment-data-in-cyber-incident-at-italys-nexi-company-blog-says/articleshow/137052634.cms"
+    }
+  ],
+  "finance_news": [
+    {
+      "headline": "SoftBank Pauses SB Energy IPO, Threatening $500B Plan",
+      "summary": "SoftBank has put on hold the IPO of its energy unit, complicating plans to bankroll its massive data center and AI infrastructure agenda backed by Nvidia.",
+      "why_it_matters": "Directly threatens the capital-raising mechanics required to sustain high-density AI data center buildouts.",
+      "source": "ET Tech",
+      "link": "https://economictimes.indiatimes.com/tech/technology/masayoshi-sons-500-billion-data-centre-bet-tested-by-unit-ipo-pause/articleshow/137052710.cms"
+    },
+    {
+      "headline": "US-China Trade Truce Extension Lifts Emerging Markets",
+      "summary": "Emerging-market stocks and currencies rallied globally following the extension of the US-China trade truce, boosting regional tech equities.",
+      "why_it_matters": "Relieves immediate macroeconomic pressure on global tech supply chains and cross-border hardware manufacturing.",
+      "source": "ET Markets",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-china-trade-truce-lifts-emerging-market-stocks/articleshow/137052406.cms"
+    },
+    {
+      "headline": "Trump Orders Review of US Job Offshoring via GCCs",
+      "summary": "President Trump has issued a memorandum directing a 45-day review to assess the impact of offshoring American corporate jobs through Global Capability Centers.",
+      "why_it_matters": "Could trigger regulatory or tax friction for multinational enterprises utilizing foreign engineering and back-office hubs.",
+      "source": "ET Tech",
+      "link": "https://economictimes.indiatimes.com/tech/information-tech/trump-orders-review-of-offshoring-of-american-jobs-through-gccs/articleshow/137031720.cms"
+    },
+    {
+      "headline": "Wall Street Split on 2027 Outlook Amid Market Shocks",
+      "summary": "Economists and strategists remain deeply divided heading into 2027 regarding Federal Reserve rate paths, inflation risks, and sustainable AI investment returns.",
+      "why_it_matters": "Indicates high market volatility and capital allocation uncertainty for tech growth assets in the upcoming year.",
+      "source": "ET Markets",
+      "link": "https://economictimes.indiatimes.com/markets/rssfeeds/Lu Wang"
+    },
+    {
+      "headline": "Adani Group Outperforms Tata and Reliance in 2026",
+      "summary": "Adani Group captured market attention in 2026 with a massive market value surge, fresh institutional investments, and aggressive strategic acquisitions.",
+      "why_it_matters": "Demonstrates shifting corporate leadership dynamics within major emerging market equity benchmarks.",
+      "source": "ET Markets",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/adani-group-steals-the-dalal-street-show-leaves-tata-and-reliance-behind-in-2026/slideshow/137053682.cms"
+    }
+  ],
+  "startup_funding": [],
+  "stocks_to_watch": [
+    {
+      "ticker": "NVDA",
+      "reason": "Tied to SoftBank's delayed energy unit IPO and massive capital-raising efforts for data center infrastructure."
+    },
+    {
+      "ticker": "TSLA",
+      "reason": "Under close observation following its first private delivery of the steering-wheel-free Cybercab amidst ongoing federal safety reviews."
+    },
+    {
+      "ticker": "PANW",
+      "reason": "Positioned for strategic upside following its acquisition of Terra Security to capitalize on surging enterprise AI threat demand."
+    }
+  ],
+  "hiring_trends": {
+    "signal": "While Western tech labs race to automate white-collar tasks with autonomous AI agents, political pressure is mounting against offshoring engineering roles to international GCCs.",
+    "source": "ET Tech & TechCrunch AI"
+  },
+  "contrarian_insight": {
+    "take": "The frantic race to scale AI data center infrastructure and deploy agentic software is hitting an invisible financial ceiling caused by capital market fatigue, not technological limits.",
+    "reasoning": "While headlines focus on model capabilities, the pause on SoftBank's energy IPO and Wall Street's split 2027 outlook indicate that funding sources for massive infrastructure bets are beginning to fracture."
+  }
+}
