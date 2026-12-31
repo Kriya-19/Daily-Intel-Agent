@@ -1,0 +1,132 @@
+{
+  "ai_news": [
+    {
+      "headline": "FBI Investigates Cyberattack and Theft of Google Gemini Models",
+      "summary": "The FBI is investigating a Christmas cyberattack against Google that resulted in the theft of software code from two recently released AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. Concurrently, sources indicate Anthropic faced unsuccessful hacking attempts around the same timeframe.",
+      "why_it_matters": "High-stakes IP theft in foundational AI models highlights growing national security and corporate espionage threats targeting frontier lab architectures.",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+    },
+    {
+      "headline": "Meta's AI Chief Apologizes Following Controversial Intelligence Remarks",
+      "summary": "Meta shares slipped 2.3% after chief AI officer Alexandr Wang apologized for making controversial private remarks regarding human intelligence and AI. The slip highlights ongoing volatility in public sentiment surrounding tech talent messaging.",
+      "why_it_matters": "Public communications and internal disclosures from executive leaders directly dictate valuation swings and regulatory risk profiles for mega-cap tech stocks.",
+      "source": "ET Markets",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/meta-stock-outlook-what-should-investors-watch-next/slideshow/137190917.cms"
+    },
+    {
+      "headline": "XPeng CEO Predicts Humanoid Robots Will Outprofit Cars",
+      "summary": "XPeng founder and CEO He Xiaopeng stated that the company's humanoid robotics business is projected to outearn its automotive branch in profitability within three to four years.",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "why_it_matters": "Traditional hardware-heavy enterprises are aggressively pivoting software and automation margin expectations toward physical AI infrastructure."
+    },
+    {
+      "headline": "Nvidia Faces Tumultuous 2027 as Neocloud Dependencies Shift",
+      "summary": "Neoclouds that rely on heavy backing from Nvidia to buy chips and build rental compute clusters are facing a challenging operational outlook for 2027 as market structures mature.",
+      "why_it_matters": "Changes in the financing and health of neoclouds could significantly ripple back into Nvidia\u2019s hardware demand pipelines and chip absorption rates.",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+    },
+    {
+      "headline": "Elon Musk Downplays Anthropic Data Use in Training Grok",
+      "summary": "Elon Musk dismissed the use of Anthropic coding snippets to train Grok, arguing that a microscopic number of tokens is entirely negligible against the 130 trillion tokens utilized overall.",
+      "why_it_matters": "Data lineage disputes and training dataset sourcing remain contentious ethical and legal battlegrounds for foundational model developers.",
+      "source": "ET Tech",
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/elon-musk-downplays-use-of-anthropics-ai-to-train-grok/articleshow/137185785.cms"
+    }
+  ],
+  "tech_news": [
+    {
+      "headline": "White House Signs Ban on Prediction Market War and Death Wagers",
+      "summary": "The White House announced legislation widening restrictions on Commodity Futures Trading Commission-registered prediction platforms like Kalshi and Polymarket, explicitly barring wagers on war, death, and related public interest criteria.",
+      "why_it_matters": "Regulatory crackdowns on alternative financial instruments constrain the expansion of prediction markets into sensitive geopolitical and societal risk vectors.",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law"
+    },
+    {
+      "headline": "Snapchat Settles Child Safety Lawsuit with $350 Million Payout",
+      "summary": "Snapchat agreed to a $350 million settlement with 39 states and territories, committing to institute a 90-minute daily teen time limit, nighttime access restrictions, and algorithm controls.",
+      "why_it_matters": "Increasing legal and financial accountability for youth engagement mechanics establishes a compliance blueprint that threatens ad revenue models across social platforms.",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement"
+    },
+    {
+      "headline": "Judge Rejects Tech Giants' Bid to Block California Youth Social Media Law",
+      "summary": "A US district judge rejected a motion by Google, Meta, and TikTok attempting to block California's youth social media regulations on First Amendment and Section 230 grounds.",
+      "why_it_matters": "Bypassing Section 230 defenses at the state level paves the way for a fragmented regulatory landscape that forces sweeping architectural changes for web apps.",
+      "source": "ET Tech",
+      "link": "https://economictimes.indiatimes.com/tech/technology/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law/articleshow/137187877.cms"
+    },
+    {
+      "headline": "North Korea Stole a Record $7 Billion in Crypto Assets in 2026",
+      "summary": "South Korea's spy agency reported that North Korea siphoned a record $7 billion in cryptocurrency from international platforms like Binance to bypass global economic sanctions.",
+      "why_it_matters": "Escalating state-sponsored crypto heists pose systemic security and compliance risks for centralized crypto exchanges and institutional digital asset custodians.",
+      "source": "ET Tech",
+      "link": "https://economictimes.indiatimes.com/tech/technology/north-korea-stole-record-7-billion-in-cryptocurrency-in-2026-seoul/articleshow/137157642.cms"
+    },
+    {
+      "headline": "EPA Retains Online Web Archive After Severe Public Pushback",
+      "summary": "Reversing its initial December 31st closure deadline, the Environmental Protection Agency announced it will maintain its historical searchable web repository for researchers and advocates.",
+      "why_it_matters": "The preservation of public data archives ensures continuity for scientific tracking despite shifting political environments across government agencies.",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/policy/1063798/epa-web-archive-delay"
+    }
+  ],
+  "finance_news": [
+    {
+      "headline": "Indian Government Bonds Buckle on Final Day of Worst Year Since 2020",
+      "summary": "Indian bonds dipped as hawkish Federal Reserve minutes sparked stronger expectations of US rate hikes, pushing the benchmark yield up to 7.2964% amid inflation and tightening monetary conditions.",
+      "why_it_matters": "Persistent macroeconomic headwinds and rising global yields are squeezing emerging market debt valuations and complicating domestic borrowing strategies.",
+      "source": "ET Markets",
+      "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-buckle-on-last-day-of-worst-year-in-four/articleshow/137189462.cms"
+    },
+    {
+      "headline": "India's Nifty Smallcap 250 Outperforms Larger Indices in 2026",
+      "summary": "Rebounding by 6% in 2026, the Nifty Smallcap 250 outperformed major blue-chip indices like the Nifty 50 and Midcap 150, driven by multibagger surge leaders across specialized sectors.",
+      "why_it_matters": "Market breadth shifts demonstrate that localized retail and high-risk appetite can drive returns even when macro indexes face contraction.",
+      "source": "ET Markets",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/smallcap-stocks-strike-back-10-multibaggers-that-doubled-investors-money-in-2026/slideshow/137188174.cms"
+    },
+    {
+      "headline": "Jefferies Eyes Strong December Wholesales for Auto Sector in 2027 Run-Up",
+      "summary": "Auto OEMs are anticipated to report 8-13% growth in December wholesales, with institutional analysts positioning select auto stocks for a recovery following a muted prior year.",
+      "why_it_matters": "Automotive volume trends serve as a critical leading indicator for consumer discretionary health and supply chain velocity moving into the new year.",
+      "source": "ET Markets",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/will-auto-stocks-accelerate-in-2027-after-a-muted-2026-here-are-jefferies-top-picks/slideshow/137189048.cms"
+    },
+    {
+      "headline": "Shifting Risk-Return Metrics Widens Spread for Indian Corporate Bonds",
+      "summary": "Crude oil volatility, surging US Treasury yields, and domestic inflation forced Indian bond yields higher, widening the spread between AA and A-rated bonds to 132 basis points.",
+      "why_it_matters": "Credit risk is being priced much more selectively by markets, penalizing lower-tier corporate balance sheets as capital becomes more expensive.",
+      "source": "ET Markets",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/from-liquidity-to-leverage-how-2026-changed-the-risk-return-equation-for-indian-bonds/articleshow/137188740.cms"
+    },
+    {
+      "headline": "MoveInSync Files Draft Papers for Initial Public Offering",
+      "summary": "Mobility and enterprise tech provider MoveInSync has filed draft IPO papers combining fresh capital issuance and an offer for sale to support debt repayment and strategic takeovers.",
+      "why_it_matters": "Venture-backed tech firms are actively testing public market depth for exits as institutional investors seek liquidity paths.",
+      "source": "ET Tech",
+      "link": "https://economictimes.indiatimes.com/tech/startups/nexus-ventures-qualcomm-backed-moveinsync-technology-solutions-files-ipo-papers/articleshow/137162284.cms"
+    }
+  ],
+  "startup_funding": [],
+  "stocks_to_watch": [
+    {
+      "ticker": "META",
+      "reason": "Shares fell following executive PR fallout, intensifying scrutiny over Meta's public communications and AI risk strategy."
+    },
+    {
+      "ticker": "GOOGL",
+      "reason": "Facing an active FBI investigation regarding high-profile model code theft on its recent Gemini releases."
+    }
+  ],
+  "hiring_trends": {
+    "signal": "Junior software developer roles are facing downward compression as companies lean on automation, while cybersecurity, governance, and infrastructure engineering roles experience surging demand to patch new AI security exposures.",
+    "source": "TechCrunch AI"
+  },
+  "contrarian_insight": {
+    "take": "The narrative that AI application costs will plummet while foundation model builders retain all pricing power is inverted for 2027; commoditization will compress margins for raw compute renters while enterprise infrastructure integration costs balloon.",
+    "reasoning": "As neocloud financing tightens and open-source models proliferate, the true financial bottleneck shifts away from training token acquisition toward operational risk management and security maintenance."
+  }
+}
